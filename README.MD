@@ -1,6 +1,9 @@
-<h1><img src="Media/AppIcon.png" width="40" align="center"> Clutter Cut</h1>
+<div align="center">
+  <img src="Media/AppIcon.png" alt="ClutterCut App Icon" width="80" height="80">
+  <h1>ClutterCut</h1>
+  <p>An app dedicated to finding and removing similar and duplicate photos from your library.</p>
+</div>
 
-ClutterCut is an app dedicated to removing similar duplicates of photos in your library.
 
 So many people take a million photos of the same thing and end up with a bloated camera roll.
 
