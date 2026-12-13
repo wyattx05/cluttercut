@@ -5,9 +5,13 @@
 </div>
 
 
-So many people take a million photos of the same thing and end up with a bloated camera roll.
+<p align="center">
+  So many people take a million photos of the same thing and end up with a bloated camera roll.
+</p>
 
-Clutter cut groups photos together based on time taken and location and puts them into stacks easily allowing you to go through and remove all but the best photos for each stack.
+<p align="center">
+  Clutter cut groups photos together based on time taken and location and puts them into stacks easily allowing you to go through and remove all but the best photos for each stack.
+</p>
 
 ## Screenshots
 <table>
